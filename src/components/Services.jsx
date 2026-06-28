@@ -31,7 +31,7 @@ const TagCard = ({ number, title, text, className, aosDelay, aosType, pathLength
       data-aos={aosType || "fade-up"} 
       data-aos-delay={aosDelay}
       className={`w-72 sm:w-80 rounded-[2rem] p-2 relative flex flex-col items-center hover:scale-[1.02] transition-all duration-700 z-10 ${className} ${
-        isActive ? 'bg-[#ff2a2a] border-red-400 shadow-[0_20px_50px_rgba(255,42,42,0.4)]' : 'bg-white border border-gray-200 shadow-[0_15px_40px_rgba(0,0,0,0.06)] hover:shadow-[0_20px_50px_rgba(0,0,0,0.12)]'
+        isActive ? 'bg-cyan-500 border-cyan-400 shadow-[0_20px_50px_rgba(6,182,212,0.35)]' : 'bg-white border border-gray-200 shadow-[0_15px_40px_rgba(0,0,0,0.06)] hover:shadow-[0_20px_50px_rgba(0,0,0,0.12)]'
       }`}
     >
       {/* The hole punch */}
@@ -41,10 +41,10 @@ const TagCard = ({ number, title, text, className, aosDelay, aosType, pathLength
       
       {/* Inner container */}
       <div className={`w-full h-full rounded-[1.5rem] mt-8 p-8 flex flex-col min-h-[220px] transition-colors duration-700 ${
-        isActive ? 'bg-red-700/50' : 'bg-[#f4f4f4]'
+        isActive ? 'bg-cyan-900/40' : 'bg-[#f4f4f4]'
       }`}>
         <span className={`text-xl font-bold mb-2 font-serif italic transition-colors duration-700 ${
-          isActive ? 'text-red-200' : 'text-gray-400'
+          isActive ? 'text-cyan-100' : 'text-gray-400'
         }`}>{number}</span>
         
         <h3 className={`text-2xl font-black mb-3 tracking-tight transition-colors duration-700 ${
@@ -52,7 +52,7 @@ const TagCard = ({ number, title, text, className, aosDelay, aosType, pathLength
         }`}>{title}</h3>
         
         <p className={`text-sm leading-relaxed font-medium transition-colors duration-700 ${
-          isActive ? 'text-red-100' : 'text-gray-500'
+          isActive ? 'text-cyan-50' : 'text-gray-500'
         }`}>
           {text}
         </p>
@@ -73,30 +73,53 @@ const Services = () => {
 
   return (
     <section 
-      id="services"
+      id="skills"
       ref={containerRef}
       className="bg-white pt-24 pb-32 px-6 md:px-12 w-full relative overflow-hidden font-sans bg-[linear-gradient(to_right,#8080800a_1px,transparent_1px),linear-gradient(to_bottom,#8080800a_1px,transparent_1px)] bg-[size:80px_80px]"
     >
       <div className="max-w-6xl mx-auto relative md:h-[1350px]">
         
-        {/* Header Content */}
-        <div data-aos="fade-up" className="md:absolute top-10 left-0 md:w-[450px] z-20 mb-16 md:mb-0">
-          <div className="inline-block border border-gray-300 rounded-full px-5 py-1.5 text-sm text-gray-600 font-bold mb-8 shadow-sm bg-white">
-            How we work
-          </div>
-          <h2 className="text-4xl md:text-5xl lg:text-6xl font-black text-gray-900 leading-[1.1] mb-6 tracking-tight relative">
-            Let us show you how we drive your brand to new heights
-            {/* Hand-drawn arrow */}
-            <svg className="absolute -bottom-10 right-10 w-12 h-12 text-gray-800" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M14 5l7 7m0 0l-7 7m7-7H3" className="hidden" />
-              <path d="M4 4 Q 10 10 15 15 M 15 15 L 10 15 M 15 15 L 15 10" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
-            </svg>
-          </h2>
-          <p className="text-gray-500 text-base md:text-lg max-w-sm font-medium leading-relaxed">
-            We follow a structured, creative, and highly technical approach to turn your ideas into robust full-stack applications.
-          </p>
-        </div>
+       {/* Header */}
+<div
+  data-aos="fade-up"
+  className="md:absolute top-10 left-0 md:w-[460px] z-20 mb-16 md:mb-0"
+>
 
+  <div className="inline-block border border-cyan-400 rounded-full px-5 py-1.5 text-sm text-cyan-600 font-bold mb-8 shadow-sm bg-white">
+    My Expertise
+  </div>
+
+  <h2 className="text-4xl md:text-5xl lg:text-6xl font-black text-gray-900 leading-[1.1] mb-6 tracking-tight relative">
+
+    Technologies
+    <br />
+    & Skills
+
+    <svg
+      className="absolute -bottom-10 right-10 w-12 h-12 text-cyan-500"
+      fill="none"
+      stroke="currentColor"
+      viewBox="0 0 24 24"
+    >
+      <path d="M4 4 Q 10 10 15 15 M15 15 L10 15 M15 15 L15 10"
+        strokeWidth="2"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+    </svg>
+
+  </h2>
+
+  <p className="text-gray-600 text-base md:text-lg max-w-sm font-medium leading-relaxed">
+
+    My technical toolkit spans Artificial Intelligence,
+    Machine Learning, Cloud Computing,
+    Full Stack Development and DevOps technologies,
+    enabling me to build scalable real-world applications.
+
+  </p>
+
+</div>
         {/* Desktop SVG Animated Dashed Line */}
         <svg 
           className="hidden md:block absolute top-0 left-0 w-full h-[1350px] pointer-events-none z-0" 
@@ -174,9 +197,10 @@ const Services = () => {
         <div className="flex flex-col gap-8 md:gap-12 items-center md:block relative z-10 w-full pt-4 md:pt-0 pb-12 md:pb-0">
           
           <TagCard 
+
             number="01"
-            title="Define"
-            text="We start by understanding your goals, user requirements, and technical constraints to lay a rock-solid foundation for the project."
+            title="Programming"
+            text="Python, Java, C, JavaScript and SQL for building efficient software solutions and solving algorithmic problems."
             className="md:absolute md:top-[10px] md:right-[5%] lg:right-[10%] rotate-2 md:rotate-6"
             aosType="fade-left"
             aosDelay="100"
@@ -184,10 +208,10 @@ const Services = () => {
             containerRef={containerRef}
           />
 
-          <TagCard 
-            number="02"
-            title="Design"
-            text="Creating intuitive, pixel-perfect user interfaces and wireframes that guarantee an engaging and accessible user experience."
+          <TagCard
+             number="02"
+             title="AI & Machine Learning"
+             text="TensorFlow, Keras, OpenCV, Scikit-learn, NumPy and Pandas for Computer Vision, Deep Learning and predictive analytics."
             className="md:absolute md:top-[450px] md:left-[5%] lg:left-[10%] -rotate-2 md:-rotate-6"
             aosType="fade-right"
             aosDelay="200"
@@ -195,10 +219,10 @@ const Services = () => {
             containerRef={containerRef}
           />
 
-          <TagCard 
+          <TagCard
             number="03"
-            title="Build"
-            text="Developing scalable frontend architectures and secure backend systems using the latest modern tech stack."
+            title="Web Development"
+            text="React.js, Node.js, Express.js, HTML, CSS, Tailwind CSS and REST APIs for creating fast, responsive and scalable web applications."
             className="md:absolute md:top-[700px] md:right-[5%] lg:right-[15%] rotate-1 md:rotate-3"
             aosType="fade-left"
             aosDelay="300"
@@ -206,10 +230,10 @@ const Services = () => {
             containerRef={containerRef}
           />
 
-          <TagCard 
+          <TagCard
             number="04"
-            title="Launch"
-            text="Rigorous testing, optimization, and seamless deployment to cloud infrastructure, followed by ongoing support."
+            title="Cloud & DevOps"
+            text="Docker, Kubernetes, Google Cloud Platform, Microsoft Azure, Git and GitHub for deployment, containerization and cloud-native development."
             className="md:absolute md:top-[1050px] md:left-[15%] lg:left-[25%] -rotate-1 md:-rotate-3"
             aosType="fade-right"
             aosDelay="400"
@@ -223,7 +247,7 @@ const Services = () => {
             data-aos-delay="600"
             className="hidden md:block absolute top-[1250px] left-[60%] font-['Caveat',cursive] text-3xl text-gray-600 rotate-6"
           >
-            Ready to be delivered!
+            Always Learning 🚀
           </div>
 
         </div>

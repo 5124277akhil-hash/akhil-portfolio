@@ -1,52 +1,135 @@
-import React from 'react';
+import React from "react";
 
 const Footer = () => {
   return (
-    <footer className="bg-[#111111] text-[#d4d4d4] py-16 px-6 md:px-12 w-full font-mono text-[10px] md:text-xs tracking-widest flex flex-col justify-between min-h-[50vh]">
-      
-      {/* Top Row */}
-      <div className="grid grid-cols-1 md:grid-cols-3 gap-12 md:gap-8 w-full font-medium">
-        <div className="flex flex-col gap-1">
-          <p>Cinematic & Creative Production</p>
-          <p>Lighting, Editing, Photo</p>
-          <p>Motion Graphics</p>
-        </div>
-        
-        <div className="flex flex-col gap-1 md:items-center">
-          <p>5+ years of experience</p>
-          <a href="#work" className="underline hover:text-white transition-colors mt-1 underline-offset-4 decoration-1">View Work</a>
-        </div>
-        
-        <div className="flex flex-col gap-1 md:items-end">
-          <p>Worldwide Available</p>
-          <p>{new Date().getFullYear()}</p>
-        </div>
-      </div>
+    <footer className="bg-[#050816] text-white py-20 px-6 md:px-12 border-t border-slate-800">
 
-      {/* Middle Huge Text */}
-      <div className="w-full flex justify-center items-center py-20 md:py-24 overflow-hidden">
-        <h2 className="text-[18vw] md:text-[16vw] leading-none font-sans font-bold tracking-tighter lowercase select-none text-[#f4f4f4] w-full text-center">
-          leeshark
-        </h2>
-      </div>
+      <div className="max-w-7xl mx-auto">
 
-      {/* Bottom Row */}
-      <div className="grid grid-cols-1 md:grid-cols-3 gap-12 md:gap-8 w-full items-end font-medium">
-        <div className="flex flex-col gap-6">
-          <a href="#contact" className="underline hover:text-white transition-colors underline-offset-4 decoration-1 font-bold">Contact</a>
-          <p className="text-white/60 font-mono text-[9px] md:text-[10px]">
-            &copy; {new Date().getFullYear()} Leeshark Studio | Built with React
+        {/* Top */}
+
+        <div className="grid md:grid-cols-3 gap-10 mb-20">
+
+          <div>
+<h3 className="text-3xl font-extrabold text-cyan-400 mb-4">              Akhil Dangeti
+            </h3>
+
+            <p className="text-gray-400 leading-8">
+              AI & Machine Learning Engineer
+              <br />
+              Full Stack Developer
+              <br />
+              Cloud Computing Enthusiast
+            </p>
+          </div>
+
+          <div>
+
+            <h4 className="text-lg font-semibold mb-4">
+              Quick Links
+            </h4>
+
+            <div className="flex flex-col gap-3">
+
+              <a href="#hero" className="hover:text-cyan-400 transition">
+                Home
+              </a>
+
+              <a href="#about" className="hover:text-cyan-400 transition">
+                About
+              </a>
+
+              <a href="#skills" className="hover:text-cyan-400 transition">
+                Skills
+              </a>
+
+              <a href="#projects" className="hover:text-cyan-400 transition">
+                Projects
+              </a>
+
+              <a href="#contact" className="hover:text-cyan-400 transition">
+                Contact
+              </a>
+
+            </div>
+
+          </div>
+
+          <div>
+
+            <h4 className="text-lg font-semibold mb-4">
+              Connect
+            </h4>
+
+            <div className="flex flex-col gap-3">
+
+              <a
+                href="mailto:5124277akhil@gmail.com"
+                className="hover:text-cyan-400 transition"
+              >
+                5124277akhil@gmail.com
+              </a>
+
+              <a
+                href="https://www.linkedin.com/in/akhildangeti01"
+                target="_blank"
+                rel="noreferrer"
+                className="hover:text-cyan-400 transition"
+              >
+                LinkedIn
+              </a>
+
+              <a
+                href="https://github.com/5124277akhil-hash"
+                target="_blank"
+                rel="noreferrer"
+                className="hover:text-cyan-400 transition"
+              >
+                GitHub
+              </a>
+
+            </div>
+
+          </div>
+
+        </div>
+
+        {/* Center */}
+
+        <div className="text-center mb-16">
+
+          <h1 className="text-[14vw] md:text-[9vw] font-black tracking-tight text-white">
+            AKHIL
+          </h1>
+
+          <>
+  <p className="text-cyan-400 tracking-[0.35em] uppercase mt-2">
+    Building Intelligent Solutions
+  </p>
+
+  <p className="text-gray-400 mt-4 text-lg">
+    AI • Machine Learning • Full Stack • Cloud
+  </p>
+</>
+
+        </div>
+
+        {/* Bottom */}
+
+        <div className="border-t border-slate-800 pt-8 flex flex-col md:flex-row justify-between items-center gap-6">
+
+          <p className="text-gray-500 text-sm">
+            © {new Date().getFullYear()} Akhil Dangeti. All Rights Reserved.
           </p>
+
+          <p className="text-gray-500 text-sm">
+            Built with React • Vite • Tailwind CSS
+          </p>
+
         </div>
-        
-        <div className="flex flex-col gap-1 md:items-center">
-          <a href="mailto:hello@leeshark.com" className="underline hover:text-white transition-colors underline-offset-4 decoration-1 lowercase">hello@leeshark.com</a>
-        </div>
-        
-        <div className="flex flex-col gap-1 md:items-end">
-          <a href="#" className="underline hover:text-white transition-colors underline-offset-4 decoration-1">Privacy Policy</a>
-        </div>
+
       </div>
+
     </footer>
   );
 };
